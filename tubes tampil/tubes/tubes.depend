@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1795778923 source:d:\markas coding\cpp\tubes tampil\tubes\main.cpp
+	<iostream>
+	"perpustakaan.h"
+
+1795778875 d:\markas coding\cpp\tubes tampil\tubes\perpustakaan.h
+	<string>
+
+1795778956 source:d:\markas coding\cpp\tubes tampil\tubes\perpustakaan.cpp
+	<iostream>
+	<string>
+	"perpustakaan.h"
+
